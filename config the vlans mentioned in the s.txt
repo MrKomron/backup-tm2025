@@ -1,0 +1,12 @@
+config the vlans mentioned in the scematic above using vtp, then ensure complete connectivity between all pcs within the samen vlan
+create a separate memanagement vlan than can be used to make an ssh connection to all switches from any pc . config and test each ssh connection!
+use only an absolute minimum of ip addresses on the vlans to implement these requirements. 
+apply best practices fro for trunk connections where applicable
+make sure that only the already connected pcs can use the assigned switch ports; if any other pc connects to them, they should be protectedfrom that. trigger this protection for the port to which pc0 is connected. it is sufficient to do this for the port that pc0 is connected to.
+to make evaluation possible make sure to:
+document usernames and password used on any devides 
+whithout 
+annotate on the pachter tracer schematic 
+all vlan names, net workaddressses
+ip address of each pc and server put a label near the device
+set a seperte hostname for each switch
